@@ -1,0 +1,4 @@
+---
+layout: null
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Riverside news</title></head><body><h1>Riverside news</h1><ul>{% for post in site.posts %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endfor %}</ul></body></html>

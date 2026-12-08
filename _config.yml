@@ -1,0 +1,3 @@
+title: Riverside Community Updates
+markdown: kramdown
+permalink: /news/:year/:month/:day/:title/
